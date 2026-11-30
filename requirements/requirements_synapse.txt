@@ -48,7 +48,8 @@ oauthlib==4.0.1
 #
 pycryptodome==3.23.0
 #
-idna==3.11
+# Due to backwards compatibility contraints, idna will not be changed.
+idna==3.11  # pyup: ignore
 #
 python-dateutil==2.9.0.post0
 #
