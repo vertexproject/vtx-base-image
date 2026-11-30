@@ -16,7 +16,7 @@ xxhash==4.0.2
 #
 lmdb==1.7.3
 #
-regex==2026.9.29
+regex==2026.11.19
 #
 PyYAML==6.0.4
 #
@@ -48,7 +48,8 @@ oauthlib==4.0.1
 #
 pycryptodome==3.23.0
 #
-idna==3.11
+# Due to backwards compatibility contraints, idna will not be changed.
+idna==3.11  # pyup: ignore
 #
 python-dateutil==2.9.0.post0
 #
