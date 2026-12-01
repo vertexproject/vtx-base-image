@@ -51,7 +51,7 @@ pycryptodome==3.23.0
 # Due to backwards compatibility contraints, idna will not be changed.
 idna==3.11  # pyup: ignore
 #
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
 #
 pytz==2025.2
 #
