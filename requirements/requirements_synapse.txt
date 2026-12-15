@@ -18,7 +18,7 @@ lmdb==1.7.3
 #
 regex==2026.11.30
 #
-PyYAML==6.0.4
+PyYAML==6.0.5
 #
 prompt-toolkit==3.0.53
 #
