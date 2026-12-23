@@ -32,7 +32,7 @@ fastjsonschema==2.21.2
 #
 stix2-validator==3.2.0
 #
-base58==2.1.1
+base58==2.2.0
 #
 python-bitcoinlib==0.12.2
 #
