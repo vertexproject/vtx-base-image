@@ -21,7 +21,7 @@ arrow==1.4.0
 ###################################
 # referencing -> attrs
 # jsonschema -> attrs
-attrs==26.1.0
+attrs==26.2.0
 ###################################
 # requests -> certifi
 certifi==2026.11.20
